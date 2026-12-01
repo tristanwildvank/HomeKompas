@@ -1,0 +1,7 @@
+{
+  "applicationId": "nl.dealengine.app",
+  "versionCode": 2,
+  "versionName": "0.2-test",
+  "apkUrl": "https://raw.githubusercontent.com/tristanwildvank/HomeKompas/main/DealEngine/DealEngine-0.2-test.apk",
+  "notes": "Updatefunctie toegevoegd. Twee DealMakers en instelbaar zoekschema."
+}
